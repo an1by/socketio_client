@@ -4,7 +4,6 @@ use crate::parser::{Decoder, Encoder, Packet};
 use crate::socket::Socket;
 use crate::transport::EngineTransport;
 use crate::url;
-use serde_json::Value;
 use std::collections::HashMap;
 use std::sync::Arc;
 use tokio::sync::Mutex;

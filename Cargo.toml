@@ -7,7 +7,6 @@ license = "MIT"
 repository = "https://github.com/an1by/socketio_client"
 documentation = "https://docs.rs/crate/socketio_client"
 readme = "README.md"
-categories = [""]
 keywords = ["websocket", "socket-io", "socket-io-client"]
 authors = ["An1by"]
 
